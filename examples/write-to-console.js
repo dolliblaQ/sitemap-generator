@@ -12,3 +12,5 @@ sitemap.end();
 streamToPromise(sitemap)
   .then((sm) => console.log(sm.toString()))
   .catch(console.error);
+
+# updated 2021-02-21T08:58:23
